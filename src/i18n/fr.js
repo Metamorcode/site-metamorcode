@@ -44,9 +44,9 @@ const fr = {
 
   home: {
     hero: {
-      titleA: "Une technologie faite pour prendre soin,",
-      titleEm: "pas pour la paperasse",
-      lead: "MetaSenior réunit plannings, pointage, paie et facturation dans un seul système, pour que votre équipe passe moins de temps sur l'administratif et plus de temps avec les personnes.",
+      titleA: "Plannings, pointage et paie de votre équipe de soins,",
+      titleEm: "dans un seul système.",
+      lead: "MetaSenior organise le quotidien des services d'aide à domicile et des EHPAD, de l'équipe du matin à la fiche de paie de fin de mois.",
       stat1Label: "Intervenants gérés",
       stat2Label: "Jours pour clôturer la paie",
       stat2Value: "8 → 2",

@@ -44,9 +44,9 @@ const en = {
 
   home: {
     hero: {
-      titleA: "Technology made for caring,",
-      titleEm: "not for paperwork",
-      lead: "MetaSenior brings rotas, time clock, payroll and billing together in one system, so your team spends less time on admin and more time with people.",
+      titleA: "Rotas, time clock and payroll for your care team,",
+      titleEm: "in one system.",
+      lead: "MetaSenior runs the day-to-day of home care companies and care homes, from the morning shift to the end-of-month payslip.",
       stat1Label: "Staff managed",
       stat2Label: "Days to close payroll",
       stat2Value: "8 → 2",

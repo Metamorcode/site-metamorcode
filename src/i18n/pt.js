@@ -56,9 +56,9 @@ const pt = {
 
   home: {
     hero: {
-      titleA: "Tecnologia feita para cuidar,",
-      titleEm: "não para papéis",
-      lead: "O MetaSenior junta escalas, ponto, salários e faturação num só sistema, para que a sua equipa passe menos tempo em burocracia e mais tempo com as pessoas.",
+      titleA: "Escalas, ponto e salários da sua equipa de cuidado,",
+      titleEm: "num só sistema.",
+      lead: "O MetaSenior organiza o dia a dia de empresas de apoio domiciliário, lares e ERPI, do turno da manhã ao recibo do fim do mês.",
       stat1Label: "Colaboradores geridos",
       stat2Label: "Dias para fechar a folha",
       stat2Value: "8 → 2",

@@ -44,9 +44,9 @@ const es = {
 
   home: {
     hero: {
-      titleA: "Tecnología hecha para cuidar,",
-      titleEm: "no para papeles",
-      lead: "MetaSenior reúne turnos, fichaje, nóminas y facturación en un solo sistema, para que su equipo pase menos tiempo con la burocracia y más tiempo con las personas.",
+      titleA: "Turnos, fichaje y nóminas de su equipo de cuidado,",
+      titleEm: "en un solo sistema.",
+      lead: "MetaSenior organiza el día a día de empresas de ayuda a domicilio y residencias de mayores, del turno de la mañana a la nómina de fin de mes.",
       stat1Label: "Trabajadores gestionados",
       stat2Label: "Días para cerrar las nóminas",
       stat2Value: "8 → 2",

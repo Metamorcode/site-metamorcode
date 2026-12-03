@@ -89,8 +89,8 @@
   position: relative; overflow: hidden; background: var(--n-bg); color: var(--n-soft); min-height: calc(min(50vw, 680px) * 1.1255); display: flex; align-items: center; }
 .mc-nhero__img { position: absolute; right: 0; bottom: 0; width: min(50vw, 680px); height: auto; -webkit-mask-image: linear-gradient(to right, transparent 0, #000 22%); mask-image: linear-gradient(to right, transparent 0, #000 22%); }
 .mc-nhero__grid { position: static; width: 100%; padding-top: 72px; padding-bottom: 72px; }
-.mc-nhero__text { position: relative; z-index: 2; max-width: 560px; }
-.mc-nhero h1 { color: var(--n-lilac); font-size: clamp(42px, 5.4vw, 76px); line-height: 1.02; font-weight: 600; letter-spacing: -0.04em; margin: 0 0 28px; }
+.mc-nhero__text { position: relative; z-index: 2; max-width: 600px; }
+.mc-nhero h1 { color: var(--n-lilac); font-size: clamp(36px, 4.3vw, 62px); line-height: 1.06; font-weight: 600; letter-spacing: -0.035em; margin: 0 0 28px; }
 .mc-nhero h1 em { display: block; font-style: italic; font-weight: 500; }
 .mc-nhero__lead { margin: 0 0 36px; font-size: 19px; line-height: 1.5; color: var(--n-soft); max-width: 40ch; }
 .mc-nhero__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; margin-bottom: 36px; }
