@@ -111,6 +111,18 @@ const fr = {
         location: "Bracelet et capteurs par pièce",
         kids: "La journée de chaque enfant",
       },
+      more: {
+        labels: {"does": "Ce qu'il fait", "adds": "Pour votre structure"},
+        center: ["Plannings, pointage, RH, paie et facturation des clients au même endroit.", "C'est la base : tous les autres produits utilisent les mêmes données, sans double saisie."],
+        client: ["Les établissements demandent du personnel et suivent chaque demande dans une app, au lieu d'appels et d'e-mails.", "Moins d'appels à la coordination ; chaque demande est enregistrée et prête à facturer."],
+        box: ["Un boîtier installé sur place où l'équipe enregistre ses arrivées et départs.", "Les pointages arrivent seuls dans MetaSenior pour validation par les RH, sans feuilles papier."],
+        ai: ["Posez des questions en langage simple sur les plannings, les heures ou les coûts.", "Des réponses en quelques secondes, sans export Excel ni attente de rapports."],
+        point: ["Une app pour que les intervenants à domicile pointent depuis leur téléphone, avec localisation.", "Vous savez qui est arrivé à chaque visite, et les heures passent directement en paie."],
+        life: ["Le suivi du quotidien de chaque résident : repas, médicaments, humeur et incidents.", "L'équipe saisit une seule fois et l'information est disponible pour les soins, la direction et les familles."],
+        family: ["Un portail où la famille voit les repas, les médicaments, les incidents et les factures.", "Moins d'appels pour prendre des nouvelles, et plus de confiance envers l'établissement."],
+        location: ["Un bracelet et des capteurs indiquent dans quelle pièce se trouve chaque résident.", "L'équipe retrouve chaque personne rapidement et la famille est rassurée."],
+        kids: ["La journée de chaque enfant à la crèche : repas, eau, sommeil, médicaments et humeur.", "Les parents reçoivent les nouvelles et les factures dans l'app, et la crèche utilise le même système que l'établissement."],
+      },
       names: { ai: "MetaSenior IA", family: "Portail des familles", location: "Localisation" },
     },
     quote: {

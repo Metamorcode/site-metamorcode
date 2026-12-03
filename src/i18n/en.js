@@ -111,6 +111,18 @@ const en = {
         location: "Wristband and room sensors",
         kids: "Each child's day",
       },
+      more: {
+        labels: {"does": "What it does", "adds": "For your organisation"},
+        center: ["Rotas, time clock, HR, payroll and client billing in one place.", "It is the base: every other product uses the same data, with no duplicated work."],
+        client: ["Care homes request staff and follow each request in an app, instead of phone calls and emails.", "Fewer calls to coordination; every request is logged and ready to bill."],
+        box: ["A device installed on site where the team clocks in and out.", "Clock-ins reach MetaSenior automatically for HR to validate, with no paper sheets."],
+        ai: ["Ask plain-language questions about rotas, hours or costs.", "Answers in seconds, without exporting to Excel or waiting for reports."],
+        point: ["An app for home-care staff to clock in from their phone, with location.", "You know who arrived at each visit, and the hours go straight into payroll."],
+        life: ["A record of each resident's routine: meals, medication, mood and incidents.", "Staff record it once and it is available to nursing, management and families."],
+        family: ["A portal where families see meals, medication, incidents and invoices.", "Fewer calls asking how their relative is doing, and more trust in your service."],
+        location: ["A wristband and sensors show which room each resident is in.", "Staff find each person quickly and families feel reassured."],
+        kids: ["Each child's day at nursery: meals, water, sleep, medication and mood.", "Parents get updates and invoices in the app, and the nursery uses the same system as the care home."],
+      },
       names: { ai: "MetaSenior AI", family: "Family Portal", location: "Location" },
     },
     quote: {

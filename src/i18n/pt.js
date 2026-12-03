@@ -123,6 +123,18 @@ const pt = {
         location: "Pulseira e sensores por divisão",
         kids: "O dia de cada criança",
       },
+      more: {
+        labels: {"does": "O que faz", "adds": "Na sua empresa"},
+        center: ["Escalas, ponto, RH, salários e faturação de clientes num só lugar.", "É a base: todos os outros produtos usam os mesmos dados, sem duplicar trabalho."],
+        client: ["Os lares pedem colaboradores e acompanham cada pedido numa app, em vez de telefonemas e emails.", "Menos chamadas para a coordenação, cada pedido fica registado e pronto para faturar."],
+        box: ["Aparelho instalado no local, onde a equipa regista entradas e saídas.", "As picagens chegam sozinhas ao MetaSenior para o RH validar, sem folhas de papel."],
+        ai: ["Faça perguntas em linguagem simples sobre escalas, horas ou custos.", "Respostas em segundos, sem exportar Excel nem esperar por relatórios."],
+        point: ["App para a equipa no domicílio picar o ponto pelo telemóvel, com localização.", "Sabe quem chegou a cada visita, e as horas entram direto no processamento salarial."],
+        life: ["Registo da rotina de cada idoso: refeições, medicação, humor e ocorrências.", "A equipa regista uma vez e a informação fica disponível para enfermagem, direção e famílias."],
+        family: ["Portal onde a família vê refeições, medicação, ocorrências e faturas.", "Menos telefonemas a perguntar como está, e mais confiança na instituição."],
+        location: ["Pulseira e sensores indicam em que divisão está cada idoso.", "A equipa encontra cada pessoa depressa e a família fica mais tranquila."],
+        kids: ["O dia de cada criança na creche: refeições, água, sono, medicação e humor.", "Os pais recebem avisos e faturas na app, e a creche usa o mesmo sistema que o lar."],
+      },
       names: { ai: "MetaSenior IA", family: "Portal das Famílias", location: "Localização" },
     },
     quote: {

@@ -15,6 +15,19 @@ const TILES = [
   { key: "kids", name: "MetaKids", icon: "kid", aud: "family", status: "soon" },
 ];
 
+// Detalhe que aparece quando o quadrado cresce (rato por cima, toque ou teclado).
+function More({ e, k }) {
+  const [does, adds] = e.more[k];
+  return (
+    <div className="mc-eco__more">
+      <dl>
+        <div><dt>{e.more.labels.does}</dt><dd>{does}</dd></div>
+        <div><dt>{e.more.labels.adds}</dt><dd>{adds}</dd></div>
+      </dl>
+    </div>
+  );
+}
+
 export default function Ecosystem() {
   const { t } = useLang();
   const e = t.home.eco;
@@ -33,21 +46,23 @@ export default function Ecosystem() {
         <div className="mc-eco">
           {TILES.map((tile) =>
             tile.key === "center" ? (
-              <div key="center" className="mc-eco__center">
+              <div key="center" className="mc-eco__center" tabIndex={0}>
                 <img src={brand.butterflyWatermark} alt="" aria-hidden="true" />
                 <span className="mc-eco__kicker">{e.center.kicker}</span>
                 <div>
                   <strong>MetaSenior</strong>
                   <span>{e.center.desc}</span>
                 </div>
+                <More e={e} k="center" />
               </div>
             ) : (
-              <div key={tile.key} className={`mc-eco__tile mc-aud-${tile.aud}`}>
+              <div key={tile.key} className={`mc-eco__tile mc-aud-${tile.aud}`} tabIndex={0}>
                 <Icon name={tile.icon} size={30} stroke={1.7} className="mc-eco__icon" />
                 <div className="mc-eco__body">
                   <strong>{tile.name ?? e.names[tile.key]}</strong>
                   <span>{e.items[tile.key]}</span>
                 </div>
+                <More e={e} k={tile.key} />
                 <span className={`mc-eco__status is-${tile.status}`}>
                   <i aria-hidden="true" />
                   {e.status[tile.status]}

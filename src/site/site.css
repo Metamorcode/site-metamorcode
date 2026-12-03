@@ -48,7 +48,8 @@
 .mc-btn:hover { background: var(--mc-brand-dark); border-color: var(--mc-brand-dark); }
 .mc-btn--outline { background: transparent; color: var(--mc-brand) !important; }
 .mc-btn--outline:hover { background: var(--mc-brand-soft); border-color: var(--mc-brand); }
-.mc-btn--white { background: #fff; }
+.mc-btn--white { background: #fff; color: var(--mc-brand) !important; }
+.mc-btn--white:hover { background: var(--mc-brand-soft); border-color: var(--mc-brand); }
 .mc-btn[disabled] { opacity: 0.7; cursor: progress; }
 .mc-link-plain { color: var(--mc-ink-2) !important; text-decoration: none; padding: 6px 2px; }
 
@@ -196,6 +197,48 @@
 .mc-eco__center div { position: relative; }
 .mc-eco__center strong { display: block; font-size: 30px; font-weight: 800; letter-spacing: -0.01em; }
 .mc-eco__center div span { display: block; font-size: 15px; color: #f1e6f8; margin-top: 4px; }
+.mc-eco__center > div { position: relative; }
+.mc-eco__tile, .mc-eco__center { outline: none; cursor: default; transition: opacity 0.35s ease, box-shadow 0.35s ease; }
+.mc-eco__tile:focus-visible, .mc-eco__center:focus-visible { box-shadow: 0 0 0 3px var(--mc-brand); }
+.mc-eco__center:focus-visible { box-shadow: 0 0 0 3px #fff, 0 0 0 6px var(--mc-brand); }
+/* Detalhe escondido até o quadrado crescer */
+.mc-eco__more { display: grid; grid-template-rows: 0fr; opacity: 0; margin: 0; overflow: hidden; transition: grid-template-rows 0.4s ease, opacity 0.25s ease; }
+.mc-eco__more { position: relative; width: 100%; }
+.mc-eco__more dl { margin: 0; min-height: 0; overflow: hidden; }
+.mc-eco__more dl > div + div { margin-top: 10px; }
+.mc-eco__more dt { font-size: 12px; font-weight: 800; color: var(--aud-fg); }
+.mc-eco__more dd { margin: 2px 0 0; font-size: 15px; line-height: 1.45; color: #2f2a35; }
+.mc-eco__center .mc-eco__more dt { color: #e3c9f5; }
+.mc-eco__center .mc-eco__more dd { color: #fff; }
+.mc-eco__tile:is(:hover, :focus-within) .mc-eco__more, .mc-eco__center:is(:hover, :focus-within) .mc-eco__more { opacity: 1; }
+@media (min-width: 1081px) {
+  .mc-eco { grid-template-rows: 200px 200px 200px; transition: grid-template-columns 0.45s ease, grid-template-rows 0.45s ease; }
+  .mc-eco__tile, .mc-eco__center { min-height: 0; overflow: hidden; }
+  .mc-eco__tile .mc-eco__body { margin-top: 0; }
+  .mc-eco__tile .mc-eco__status { margin-top: auto; }
+  .mc-eco__more { display: block; max-height: 0; transition: max-height 0.45s ease, opacity 0.3s ease; }
+  .mc-eco__tile:is(:hover, :focus-within) .mc-eco__more, .mc-eco__center:is(:hover, :focus-within) .mc-eco__more { max-height: 220px; transition-delay: 0.12s; }
+  .mc-eco:has(> :is(:hover, :focus-within)) > :not(:hover, :focus-within) { opacity: 0.6; }
+  .mc-eco:has(> :is(:hover, :focus-within)) > :not(:hover, :focus-within) .mc-eco__body span,
+  .mc-eco:has(> :is(:hover, :focus-within)) > :not(:hover, :focus-within) .mc-eco__status { opacity: 0; }
+  .mc-eco__body span, .mc-eco__status { transition: opacity 0.25s ease; }
+  .mc-eco:has(> :nth-child(3n+1):is(:hover, :focus-within)) { grid-template-columns: 1.8fr 0.6fr 0.6fr; }
+  .mc-eco:has(> :nth-child(3n+2):is(:hover, :focus-within)) { grid-template-columns: 0.6fr 1.8fr 0.6fr; }
+  .mc-eco:has(> :nth-child(3n):is(:hover, :focus-within)) { grid-template-columns: 0.6fr 0.6fr 1.8fr; }
+  .mc-eco:has(> :nth-child(-n+3):is(:hover, :focus-within)) { grid-template-rows: 330px 135px 135px; }
+  .mc-eco:has(> :nth-child(n+4):nth-child(-n+6):is(:hover, :focus-within)) { grid-template-rows: 135px 330px 135px; }
+  .mc-eco:has(> :nth-child(n+7):is(:hover, :focus-within)) { grid-template-rows: 135px 135px 330px; }
+  .mc-eco:has(> :is(:hover, :focus-within)) > :not(:hover, :focus-within) { padding: 20px 22px; }
+  .mc-eco:has(> :is(:hover, :focus-within)) > :not(:hover, :focus-within) .mc-eco__body strong { font-size: 18px; }
+}
+/* Telemóvel e tablet: o detalhe abre por baixo ao tocar */
+@media (max-width: 1080px) {
+  .mc-eco__tile:is(:hover, :focus-within) .mc-eco__more, .mc-eco__center:is(:hover, :focus-within) .mc-eco__more { grid-template-rows: 1fr; }
+  .mc-eco__more dl > div:first-child { padding-top: 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mc-eco, .mc-eco__more, .mc-eco__tile, .mc-eco__center { transition: none !important; }
+}
 
 /* Testemunho */
 .mc-quote { background: var(--mc-brand); color: #fff; }
