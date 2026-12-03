@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, NavLink, Outlet, useLocation } from "react-router-dom";
 import { LANGS, LangProvider, stripLang, useLang, useLocalPath } from "@/i18n";
 import { brand } from "./images";
-import { APP_URL, EMAIL, MAILTO, PHONE_DISPLAY, PHONE_TEL, whatsappUrl } from "./contacts";
+import { EMAIL, MAILTO, PHONE_DISPLAY, PHONE_TEL, whatsappUrl } from "./contacts";
 import Icon from "./Icon";
 import "@fontsource-variable/nunito-sans";
 import "./site.css";
@@ -27,21 +27,6 @@ function LangLinks({ className }) {
         </Link>
       ))}
     </nav>
-  );
-}
-
-function TopBar() {
-  const { t } = useLang();
-  const path = useLocalPath();
-  return (
-    <div className="mc-topbar">
-      <div className="mc-container mc-topbar__inner">
-        <Link to={path("/suporte")}>{t.common.topbar.support}</Link>
-        <a href={APP_URL}>{t.common.topbar.login}</a>
-        <a href={PHONE_TEL}>{PHONE_DISPLAY}</a>
-        <LangLinks className="mc-lang" />
-      </div>
-    </div>
   );
 }
 
@@ -98,7 +83,9 @@ function Header() {
             <Link to={path("/") + "#precos"}>{n.pricing}</Link>
             <Link to={path("/") + "#resultados"}>{n.clients}</Link>
             <NavLink to={path("/empresa")}>{n.company}</NavLink>
+            <NavLink to={path("/suporte")}>{t.common.topbar.support}</NavLink>
           </nav>
+          <LangLinks className="mc-lang mc-lang--header" />
           <div className="mc-header__actions">
             <a className="mc-btn mc-btn--outline" href={whatsappUrl(t.common.waText)}>
               {t.common.talk}
@@ -106,12 +93,6 @@ function Header() {
             <Link className="mc-btn" to={path("/") + "#contacto"}>
               {t.common.demo}
             </Link>
-          </div>
-          <div className="mc-menu-extra">
-            <Link to={path("/suporte")}>{t.common.topbar.support}</Link>
-            <a href={APP_URL}>{t.common.topbar.login}</a>
-            <a href={PHONE_TEL}>{PHONE_DISPLAY}</a>
-            <LangLinks className="mc-lang mc-lang--chips" />
           </div>
         </div>
       </div>
@@ -208,7 +189,6 @@ export default function SiteLayout({ lang }) {
     <LangProvider code={lang}>
       <div className="mc-root">
         <ScrollToTarget />
-        <TopBar />
         <Header />
         <main id="conteudo">
           <Outlet />
