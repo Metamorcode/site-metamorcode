@@ -67,9 +67,10 @@ html {
 }
 
 body {
-  background: var(--color-bg);
-  color: var(--color-onDark);
-  font-family: var(--font-body);
+  margin: 0;
+  background: #ffffff;
+  color: #232027;
+  font-family: "Nunito Sans Variable", "Nunito Sans", system-ui, sans-serif;
 }
 
 .font-display {

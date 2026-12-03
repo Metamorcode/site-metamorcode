@@ -1,0 +1,260 @@
+// Textos do site em português (idioma principal).
+// As outras línguas seguem exatamente a mesma estrutura.
+
+const pt = {
+  meta: {
+    home: {
+      title: "MetaSenior | Escalas, ponto e salários para o cuidado sénior",
+      description:
+        "O MetaSenior junta escalas, picagem de ponto, salários e faturação num só sistema para apoio domiciliário, lares e ERPI.",
+    },
+    company: {
+      title: "Sobre nós | Metamorcode",
+      description:
+        "A Metamorcode é uma empresa do Porto que cria software de gestão para o cuidado sénior e infantil.",
+    },
+    support: {
+      title: "Suporte | Metamorcode",
+      description:
+        "Fale com a equipa que construiu o MetaSenior por WhatsApp, telefone ou email, e veja as perguntas frequentes.",
+    },
+  },
+
+  common: {
+    skip: "Saltar para o conteúdo",
+    topbar: { support: "Suporte", login: "Entrar no MetaSenior" },
+    nav: {
+      label: "Principal",
+      products: "Produtos",
+      pricing: "Preços",
+      clients: "Clientes",
+      company: "Empresa",
+      menu: "Menu",
+    },
+    langLabel: "Idioma",
+    talk: "Falar connosco",
+    demo: "Pedir demonstração",
+    whatsapp: "WhatsApp",
+    homeLabel: "Metamorcode, página inicial",
+    footer: {
+      about: "Software de gestão para o cuidado sénior e infantil. Porto, Portugal.",
+      products: "Produtos",
+      company: "Empresa",
+      aboutUs: "Sobre nós",
+      partners: "Parcerias",
+      support: "Suporte",
+      contact: "Contacto",
+      rights: "Todos os direitos reservados.",
+    },
+    cta: {
+      title: "Quer ver o MetaSenior na sua operação?",
+      text: "Demonstração gratuita de 30 minutos, nas suas instalações ou por videochamada.",
+    },
+    waText: "Olá, gostaria de agendar uma demonstração do MetaSenior.",
+    waHelp: "Olá, preciso de ajuda com o MetaSenior.",
+  },
+
+  home: {
+    hero: {
+      titleA: "Tecnologia feita para cuidar,",
+      titleEm: "não para papéis",
+      lead: "O MetaSenior junta escalas, ponto, salários e faturação num só sistema, para que a sua equipa passe menos tempo em burocracia e mais tempo com as pessoas.",
+      stat1Label: "Colaboradores geridos",
+      stat2Label: "Dias para fechar a folha",
+      stat2Value: "8 → 2",
+      metricLabel: "tempo no fecho da folha",
+      impactTitle: "Impacto humano",
+      impactText: "Menos papel, mais tempo com quem precisa.",
+      illustrationAlt: "Ilustração de uma senhora idosa a sorrir, de olhos fechados e rosto erguido",
+      secondary: "Ver o sistema",
+      screenAlt: "Ecrã de gestão de turnos do MetaSenior com a lista de turnos do dia",
+    },
+    proof: {
+      text: "Em uso diário na Cuidar de Si, apoio domiciliário em Vila Nova de Gaia",
+      items: [
+        { value: "300", label: "colaboradores" },
+        { value: "7.000", label: "escalas por mês" },
+        { value: "8 → 2 dias", label: "para fechar a folha" },
+      ],
+    },
+    tour: {
+      title: "Veja o MetaSenior por dentro",
+      text: "Os ecrãs reais do dia a dia de quem gere uma equipa de cuidado.",
+      groupsLabel: "Áreas do sistema",
+      screensLabel: "Ecrãs desta área",
+      screen: "Ecrã",
+      open: "Ver ecrã em grande",
+      zoom: "Ampliar",
+      zoomLabel: "Ampliar o ecrã",
+      panHint: "Deslize para os lados para ver o ecrã inteiro.",
+      prev: "Anterior",
+      next: "Seguinte",
+      close: "Fechar",
+      groups: ["Escalas e ponto", "Faturação", "Salários", "Custos", "Indicadores"],
+      slides: [
+        { label: "Escalas", title: "Escalas que se bloqueiam sozinhas", text: "Férias e baixas médicas ficam fechadas no calendário. Ao marcar um turno, só aparece quem está disponível." },
+        { label: "Planear o mês", title: "O mês inteiro planeado de uma vez", text: "Escolha o cliente, o turno e os dias. O MetaSenior cria as escalas do mês com horários, pausas e tarifas." },
+        { label: "Cada turno", title: "Cada turno com o valor certo", text: "Horário previsto e real, pausas, valor diurno e noturno, horas extra e serviços extra, tudo calculado." },
+        { label: "Validação de registos", title: "As picagens da MetaBox chegam sozinhas", text: "Cada entrada e saída é comparada com a escala. A cores, vê quem cumpriu, quem faltou e quem saiu mais cedo, e valida com um clique." },
+        { label: "Clientes", title: "Todos os clientes num só lugar", text: "Lares, empresas e particulares, com responsável, contactos e preços próprios de cada um." },
+        { label: "Processamento de clientes", title: "Quanto cobrar a cada cliente, já calculado", text: "No fim do mês, os serviços prestados a cada cliente somam-se sozinhos. Valide, gere o PDF e envie." },
+        { label: "Processamento salarial", title: "Salários fechados em dois dias", text: "Subsídios, Segurança Social, IRS, ajudas de custo e adiantamentos calculados para cada colaborador." },
+        { label: "Recibos verdes", title: "Recibos verdes sem Excel", text: "Os valores saem das escalas, com adiantamentos descontados. Valide, gere o PDF e envie por email." },
+        { label: "Descontos e adiantamentos", title: "Descontos e adiantamentos controlados", text: "Registe um adiantamento ou desconto, divida-o em parcelas e acompanhe o que já foi aplicado." },
+        { label: "Lançamento de custos", title: "Todos os custos da empresa registados", text: "Faturas, combustível, telecomunicações e Segurança Social, por empresa e por data." },
+        { label: "Custos repartidos", title: "Custos repartidos por colaborador", text: "Lance uma despesa e reparta-a por colaboradores. O desconto é criado sozinho no mês seguinte." },
+        { label: "Dashboard financeiro", title: "A margem do mês, à vista", text: "Faturação, custos e margem, recibos verdes e salários processados, por empresa e por mês." },
+        { label: "Dashboard de RH", title: "A equipa num só ecrã", text: "Colaboradores ativos, turnos, presença, faltas, férias e baixas, com a tendência dos últimos meses." },
+      ],
+    },
+    eco: {
+      title: "Tudo ligado ao MetaSenior",
+      text: "Comece pelo centro. Cada produto que juntar usa os mesmos dados, sem duplicar trabalho.",
+      legend: { manage: "Para quem gere", care: "Para quem cuida", family: "Para as famílias" },
+      center: { kicker: "O centro de tudo", desc: "Escalas, RH, salários e faturação" },
+      status: { available: "Disponível", y2027: "2027", soon: "Em breve" },
+      items: {
+        client: "Pedidos dos lares sem telefonemas",
+        box: "Picagem de ponto no local",
+        ai: "Pergunte e o sistema responde",
+        point: "Picagem no telemóvel",
+        life: "A rotina de cada idoso",
+        family: "Refeições, medicação e faturas",
+        location: "Pulseira e sensores por divisão",
+        kids: "O dia de cada criança",
+      },
+      names: { ai: "MetaSenior IA", family: "Portal das Famílias", location: "Localização" },
+    },
+    quote: {
+      text: "«A nossa equipa estava a ficar doente com a quantidade de processos e urgências. Com o MetaSenior, em menos de 3 meses já se via outra operação.»",
+      author: "Edu Marques, diretor da Cuidar de Si",
+    },
+    pricing: {
+      title: "Preços simples, por dimensão de equipa",
+      text: "Paga pelos colaboradores com turnos no mês. Utilizadores e clientes ilimitados.",
+      tiers: ["Até 50 colaboradores", "51 a 150", "151 a 300", "Mais de 300"],
+      prices: [["349 €","400 €"],["590 €","600 €"],["890 €","850 €"],["1.200 €","1.000 €"]],
+      month: "/mês",
+      setup: "Setup único",
+      popular: "Mais escolhido",
+      note1: "Todos os planos incluem o MetaSenior IA, cloud, cópias de segurança e suporte. No pagamento anual, o 1.º ano custa 11 meses.",
+      note2: "MetaBox opcional: 350 € por unidade ou 25 € por mês em aluguer. Valores sem IVA.",
+    },
+    contact: {
+      title: "Peça uma demonstração",
+      text: "30 minutos, ao vivo, com dados de exemplo parecidos com os da sua operação. Nas suas instalações ou por videochamada.",
+      offer: "Até 31/12/2026, o primeiro mês é oferecido.",
+      wa: "Falar no WhatsApp",
+      form: {
+        name: "Nome",
+        namePh: "Maria Silva",
+        org: "Instituição",
+        orgPh: "Lar Santa Clara",
+        email: "Email",
+        emailPh: "maria@lar.pt",
+        phone: "Telefone",
+        phonePh: "912 345 678",
+        size: "Número de colaboradores",
+        sizes: ["Até 50", "51 a 150", "151 a 300", "Mais de 300"],
+        submit: "Pedir demonstração",
+        sending: "A enviar…",
+        required: "Preencha o nome e o email.",
+        sentTitle: "Pedido enviado",
+        sentText: "Entramos em contacto no próprio dia ou no dia útil seguinte.",
+        error: "Não foi possível enviar. Tente pelo WhatsApp: +351 934 340 600.",
+      },
+    },
+  },
+
+  company: {
+    kicker: "Sobre a Metamorcode",
+    title: "Software de gestão feito por quem conhece o cuidado por dentro",
+    text: "Somos uma empresa do Porto que cria tecnologia para empresas de apoio domiciliário, lares, centros de dia e infantários, para que as equipas passem menos tempo em papel e mais tempo com as pessoas.",
+    products: "Conhecer os produtos",
+    badge: { value: "300 colaboradores", label: "geridos todos os dias no MetaSenior" },
+    heroAlt: "Cuidadora ajuda um idoso a levantar-se da cama em casa",
+    story: {
+      title: "A nossa história",
+      paragraphs: [
+        "Tudo começou com um pedido de uma empresa de apoio domiciliário em Vila Nova de Gaia, a Cuidar de Si: «ajudem-nos a organizar as escalas». Na altura, as escalas de centenas de profissionais viviam em folhas de Excel.",
+        "Construímos a solução lado a lado com a equipa deles. Das escalas passámos ao RH, aos salários, à faturação e à picagem de ponto, sempre a partir de problemas reais.",
+        "Hoje esse trabalho chama-se MetaSenior, e o mesmo método está a dar origem a um ecossistema completo para o cuidado.",
+      ],
+      imgAlt: "Cuidadoras acompanham idosas em cadeiras de rodas no corredor de um lar",
+    },
+    numbers: [
+      { value: "7.000", label: "escalas geridas por mês" },
+      { value: "8 → 2 dias", label: "para fechar a folha de pagamento" },
+      { value: "−70%", label: "de papel no dia a dia" },
+      { value: "20+ → 1", label: "folhas de Excel numa só plataforma" },
+    ],
+    values: {
+      title: "O que nos guia",
+      text: "Quatro compromissos que assumimos com cada instituição que trabalha connosco.",
+      items: [
+        { title: "Ouvimos primeiro", text: "Cada funcionalidade nasce de uma conversa com quem a vai usar." },
+        { title: "As regras do setor", text: "Turnos noturnos, feriados, deslocações e recibos verdes, sem adaptações." },
+        { title: "Presentes na adoção", text: "Formação presencial e acompanhamento no primeiro mês." },
+        { title: "Dados protegidos", text: "Conforme o RGPD, com acessos por perfil e cópias de segurança." },
+      ],
+    },
+    journey: {
+      title: "O nosso percurso",
+      items: [
+        { when: "Primeiro passo", title: "Escalas", text: "Turnos sem sobreposições, com férias e baixas bloqueadas." },
+        { when: "Depois", title: "MetaBox", text: "A picagem de ponto deixa o papel e entra direto nas escalas." },
+        { when: "Em 2026", title: "RH, financeiro e IA", text: "Salários, recibos verdes, faturação e o MetaSenior IA." },
+        { when: "Em 2027", title: "O ecossistema completo", text: "MetaPoint, MetaLife e MetaClient. A seguir, o Portal das Famílias e o MetaKids." },
+      ],
+    },
+    porto: {
+      title: "Do Porto para todo o país",
+      p1: "Desenhamos, desenvolvemos e damos suporte a partir do Porto, perto das instituições com quem trabalhamos.",
+      p2: "Trabalha com lares ou apoio domiciliário? Pode revender o MetaClient, o MetaLife e o MetaPoint aos seus clientes, como uma nova linha de faturação.",
+      cta: "Falar sobre parceria",
+      imgAlt: "Casal idoso num banco de jardim com vista sobre o rio Douro, no Porto",
+    },
+  },
+
+  support: {
+    kicker: "Suporte",
+    title: "Ajuda de quem construiu o sistema",
+    text: "Em dias úteis, respondemos no próprio dia ou no dia útil seguinte. Fora de horas, o MetaSenior IA responde dentro do sistema.",
+    channels: {
+      whatsapp: { title: "WhatsApp", text: "A forma mais rápida para dúvidas do dia a dia." },
+      phone: { title: "Telefone", text: "Para urgências na operação ou no fecho do mês." },
+      email: { title: "Email", text: "Para pedidos com anexos ou novas funcionalidades." },
+    },
+    ai: {
+      title: "MetaSenior IA",
+      text: "Dentro do sistema, em Suporte › Chat. Pergunte como se faz qualquer coisa e o assistente responde a partir do manual, a qualquer hora.",
+      note: "Incluído em todos os planos",
+    },
+    client: {
+      title: "Já é cliente?",
+      text: "Entre no MetaSenior para consultar o FAQ completo e as novidades de cada versão.",
+    },
+    faq: {
+      title: "Perguntas frequentes",
+      text: "Não encontrou a resposta? Fale connosco.",
+      cta: "Falar no WhatsApp",
+      items: [
+        { q: "Quanto tempo demora a pôr o MetaSenior a funcionar?", a: "Configuramos as regras de negócio, importamos colaboradores, clientes e escalas do Excel ou do papel e damos formação à equipa. Tudo isto está incluído no setup único." },
+        { q: "O que conta como colaborador ativo?", a: "Um colaborador ou prestador de serviço com pelo menos um turno no mês. Quem não trabalhou nesse mês não conta para a mensalidade." },
+        { q: "Posso experimentar antes de decidir?", a: "Sim. Fazemos uma demonstração ao vivo de 30 minutos, com dados de exemplo parecidos com os seus, nas suas instalações ou por videochamada." },
+        { q: "Os dados estão protegidos?", a: "Sim. O MetaSenior cumpre o RGPD, tem acesso por perfil de utilizador e faz cópias de segurança regulares." },
+        { q: "A MetaBox é obrigatória?", a: "Não. Pode comprá-la (350 € por unidade) ou alugá-la (25 € por unidade por mês). Em 2027 chega o MetaPoint, a picagem pelo telemóvel." },
+        { q: "Como funciona o contrato?", a: "Anual, renovado automaticamente salvo aviso prévio de 30 dias. Os preços são atualizados no máximo uma vez por ano, até à inflação." },
+        { q: "Quem responde aos pedidos de suporte?", a: "A equipa que construiu o sistema, em português, em dias úteis. Dentro do MetaSenior, o MetaSenior IA responde a qualquer hora." },
+      ],
+    },
+  },
+
+  notFound: {
+    title: "Esta página não existe",
+    text: "O endereço pode ter mudado. Volte à página inicial para continuar.",
+    back: "Voltar à página inicial",
+  },
+};
+
+export default pt;

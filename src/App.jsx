@@ -1,27 +1,36 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-import RootLayout from "@/components/layout/RootLayout";
-import Home from "@/pages/Home";
-import ModulesIndex from "@/pages/ModulesIndex";
-import ModuleDetailPage from "@/pages/ModuleDetailPage";
-import PricingPage from "@/pages/PricingPage";
-import Empresa from "@/pages/Empresa";
-import Blog from "@/pages/Blog";
-import SupportPage from "@/pages/SupportPage";
+import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
+import SiteLayout from "@/site/SiteLayout";
+import HomePage from "@/site/HomePage";
+import CompanyPage from "@/site/CompanyPage";
+import SupportPage from "@/site/SupportPage";
+import NotFoundPage from "@/site/NotFoundPage";
+
+// Português sem prefixo; espanhol, inglês e francês em /es, /en e /fr.
+const LANG_ROUTES = [
+  { code: "pt", base: "/" },
+  { code: "es", base: "/es" },
+  { code: "en", base: "/en" },
+  { code: "fr", base: "/fr" },
+];
 
 export default function App() {
   return (
     <BrowserRouter>
       <Routes>
-        <Route element={<RootLayout />}>
-          <Route index element={<Home />} />
-          <Route path="modulos-e-solucoes" element={<ModulesIndex />} />
-          <Route path="modulos-e-solucoes/:slug" element={<ModuleDetailPage />} />
-          <Route path="roadmap/:slug" element={<ModuleDetailPage />} />
-          <Route path="precos" element={<PricingPage />} />
-          <Route path="empresa" element={<Empresa />} />
-          <Route path="blog" element={<Blog />} />
-          <Route path="suporte" element={<SupportPage />} />
-        </Route>
+        {/* Endereços do site antigo, para não partir links já partilhados */}
+        <Route path="/precos" element={<Navigate to={{ pathname: "/", hash: "#precos" }} replace />} />
+        <Route path="/modulos-e-solucoes/*" element={<Navigate to={{ pathname: "/", hash: "#ecossistema" }} replace />} />
+        <Route path="/roadmap/*" element={<Navigate to={{ pathname: "/", hash: "#ecossistema" }} replace />} />
+        <Route path="/blog" element={<Navigate to="/" replace />} />
+
+        {LANG_ROUTES.map(({ code, base }) => (
+          <Route key={code} path={base} element={<SiteLayout lang={code} />}>
+            <Route index element={<HomePage />} />
+            <Route path="empresa" element={<CompanyPage />} />
+            <Route path="suporte" element={<SupportPage />} />
+            <Route path="*" element={<NotFoundPage />} />
+          </Route>
+        ))}
       </Routes>
     </BrowserRouter>
   );
