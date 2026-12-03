@@ -1,7 +1,7 @@
 import { useState } from "react";
 import emailjs from "@emailjs/browser";
 import { useLang } from "@/i18n";
-import { EMAIL, MAILTO, whatsappUrl } from "./contacts";
+import { EMAIL, mailtoUrl } from "./contacts";
 import Icon from "./Icon";
 
 // A oferta do primeiro mês deixa de aparecer depois de 31/12/2026.
@@ -55,10 +55,11 @@ export default function DemoForm() {
           <p className="mc-lead">{c.text}</p>
           {new Date() < OFFER_END && <p className="mc-offer">{c.offer}</p>}
           <div className="mc-stack">
-            <a className="mc-btn mc-btn--outline mc-btn--white" href={whatsappUrl(t.common.waText)}>
-              {c.wa}: +351 934 340 600
+            <a className="mc-btn mc-btn--outline mc-btn--white" href={mailtoUrl(t.common.mailDemo)}>
+              <Icon name="mail" size={20} />
+              {c.mailCta}
             </a>
-            <a className="mc-link-plain" href={MAILTO}>{EMAIL}</a>
+            <a className="mc-link-plain" href={mailtoUrl(t.common.mailDemo)}>{EMAIL}</a>
           </div>
         </div>
 

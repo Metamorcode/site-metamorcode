@@ -1,7 +1,7 @@
 import { useLang } from "@/i18n";
 import { usePageMeta } from "./SiteLayout";
 import { brand } from "./images";
-import { APP_URL, EMAIL, MAILTO, PHONE_DISPLAY, PHONE_TEL, whatsappUrl } from "./contacts";
+import { APP_URL, EMAIL, mailtoUrl } from "./contacts";
 import Icon from "./Icon";
 
 export default function SupportPage() {
@@ -9,13 +9,11 @@ export default function SupportPage() {
   const { t } = useLang();
   const s = t.support;
   const channels = [
-    { key: "whatsapp", icon: "whatsapp", href: whatsappUrl(t.common.waHelp), value: PHONE_DISPLAY },
-    { key: "phone", icon: "phone", href: PHONE_TEL, value: PHONE_DISPLAY },
-    { key: "email", icon: "mail", href: MAILTO, value: EMAIL },
+    { key: "email", icon: "mail", href: mailtoUrl(t.common.mailHelp), value: EMAIL },
   ];
   return (
     <>
-      <section className="mc-band">
+      <section className="mc-dark">
         <div className="mc-container mc-shero">
           <p className="mc-kicker">{s.kicker}</p>
           <h1>{s.title}</h1>
@@ -53,7 +51,7 @@ export default function SupportPage() {
         <div className="mc-faq__side">
           <h2 className="mc-h2">{s.faq.title}</h2>
           <p className="mc-lead">{s.faq.text}</p>
-          <a className="mc-btn mc-btn--outline" href={whatsappUrl(t.common.waHelp)}>{s.faq.cta}</a>
+          <a className="mc-btn mc-btn--outline" href={mailtoUrl(t.common.mailHelp)}>{s.faq.cta}</a>
         </div>
         <div className="mc-faq__list">
           {s.faq.items.map((it) => (

@@ -11,7 +11,7 @@ const en = {
     },
     support: {
       title: "Support | Metamorcode",
-      description: "Talk to the team that built MetaSenior by WhatsApp, phone or email, and read the frequently asked questions.",
+      description: "Talk to the team that built MetaSenior by email and read the frequently asked questions.",
     },
   },
 
@@ -22,7 +22,7 @@ const en = {
     langLabel: "Language",
     talk: "Talk to us",
     demo: "Book a demo",
-    whatsapp: "WhatsApp",
+    emailUs: "Send an email",
     homeLabel: "Metamorcode, home page",
     footer: {
       about: "Management software for senior care and childcare. Porto, Portugal.",
@@ -38,8 +38,8 @@ const en = {
       title: "Want to see MetaSenior in your operation?",
       text: "A free 30-minute demo, at your premises or by video call.",
     },
-    waText: "Hello, I would like to book a MetaSenior demo.",
-    waHelp: "Hello, I need help with MetaSenior.",
+    mailDemo: "MetaSenior demo request",
+    mailHelp: "MetaSenior help request",
   },
 
   home: {
@@ -144,7 +144,7 @@ const en = {
       title: "Book a demo",
       text: "30 minutes, live, with sample data similar to your operation. At your premises or by video call.",
       offer: "Until 31/12/2026, the first month is free.",
-      wa: "Talk on WhatsApp",
+      mailCta: "Send an email",
       form: {
         name: "Name",
         namePh: "Maria Silva",
@@ -161,7 +161,7 @@ const en = {
         required: "Enter your name and email.",
         sentTitle: "Request sent",
         sentText: "We'll get back to you the same day or the next working day.",
-        error: "Couldn't send. Try WhatsApp: +351 934 340 600.",
+        error: "Couldn't send. Write to us at leonardo.almonfrey@metamorcode.com.",
       },
     },
   },
@@ -221,9 +221,7 @@ const en = {
     title: "Help from the people who built the system",
     text: "On working days, we reply the same day or the next working day. Out of hours, MetaSenior AI answers inside the system.",
     channels: {
-      whatsapp: { title: "WhatsApp", text: "The fastest way for day-to-day questions." },
-      phone: { title: "Phone", text: "For urgent issues in your operation or at month end." },
-      email: { title: "Email", text: "For requests with attachments or new features." },
+      email: { title: "Email", text: "We reply as soon as possible. For questions, requests with attachments or new features." },
     },
     ai: {
       title: "MetaSenior AI",
@@ -237,7 +235,7 @@ const en = {
     faq: {
       title: "Frequently asked questions",
       text: "Didn't find the answer? Talk to us.",
-      cta: "Talk on WhatsApp",
+      cta: "Send an email",
       items: [
         { q: "How long does it take to get MetaSenior running?", a: "We set up your business rules, import staff, clients and rotas from Excel or paper, and train your team. All of this is included in the one-off setup." },
         { q: "What counts as an active staff member?", a: "A staff member or contractor with at least one shift in the month. Anyone who didn't work that month doesn't count towards the monthly fee." },

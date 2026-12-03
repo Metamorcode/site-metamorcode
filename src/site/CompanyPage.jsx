@@ -13,7 +13,7 @@ export default function CompanyPage() {
   const c = t.company;
   return (
     <>
-      <section className="mc-chero">
+      <section className="mc-chero mc-dark">
         <div className="mc-container mc-chero__inner">
           <div className="mc-chero__text">
             <p className="mc-kicker">{c.kicker}</p>

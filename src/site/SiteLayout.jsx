@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, NavLink, Outlet, useLocation } from "react-router-dom";
 import { LANGS, LangProvider, stripLang, useLang, useLocalPath } from "@/i18n";
 import { brand } from "./images";
-import { EMAIL, MAILTO, PHONE_DISPLAY, PHONE_TEL, whatsappUrl } from "./contacts";
+import { EMAIL, MAILTO, mailtoUrl } from "./contacts";
 import Icon from "./Icon";
 import "@fontsource-variable/nunito-sans";
 import "./site.css";
@@ -87,7 +87,7 @@ function Header() {
           </nav>
           <LangLinks className="mc-lang mc-lang--header" />
           <div className="mc-header__actions">
-            <a className="mc-btn mc-btn--outline" href={whatsappUrl(t.common.waText)}>
+            <a className="mc-btn mc-btn--outline" href={mailtoUrl(t.common.mailDemo)}>
               {t.common.talk}
             </a>
             <Link className="mc-btn" to={path("/") + "#contacto"}>
@@ -125,7 +125,6 @@ function Footer() {
         </div>
         <div className="mc-footer__col">
           <strong>{f.contact}</strong>
-          <a href={PHONE_TEL}>{PHONE_DISPLAY}</a>
           <a href={MAILTO}>{EMAIL}</a>
         </div>
       </div>
@@ -177,7 +176,7 @@ export function CtaBand() {
         </div>
         <div className="mc-row">
           <Link className="mc-btn" to={path("/") + "#contacto"}>{t.common.demo}</Link>
-          <a className="mc-btn mc-btn--white" href={whatsappUrl(t.common.waText)}>{t.common.whatsapp}</a>
+          <a className="mc-btn mc-btn--white" href={mailtoUrl(t.common.mailDemo)}>{t.common.emailUs}</a>
         </div>
       </div>
     </section>

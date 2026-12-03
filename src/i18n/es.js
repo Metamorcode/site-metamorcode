@@ -11,7 +11,7 @@ const es = {
     },
     support: {
       title: "Soporte | Metamorcode",
-      description: "Hable con el equipo que creó MetaSenior por WhatsApp, teléfono o email, y consulte las preguntas frecuentes.",
+      description: "Hable con el equipo que creó MetaSenior por email y consulte las preguntas frecuentes.",
     },
   },
 
@@ -22,7 +22,7 @@ const es = {
     langLabel: "Idioma",
     talk: "Hablar con nosotros",
     demo: "Pedir demostración",
-    whatsapp: "WhatsApp",
+    emailUs: "Enviar email",
     homeLabel: "Metamorcode, página de inicio",
     footer: {
       about: "Software de gestión para el cuidado de mayores y de niños. Oporto, Portugal.",
@@ -38,8 +38,8 @@ const es = {
       title: "¿Quiere ver MetaSenior en su operación?",
       text: "Demostración gratuita de 30 minutos, en sus instalaciones o por videollamada.",
     },
-    waText: "Hola, me gustaría agendar una demostración de MetaSenior.",
-    waHelp: "Hola, necesito ayuda con MetaSenior.",
+    mailDemo: "Solicitud de demostración de MetaSenior",
+    mailHelp: "Solicitud de ayuda con MetaSenior",
   },
 
   home: {
@@ -144,7 +144,7 @@ const es = {
       title: "Pida una demostración",
       text: "30 minutos, en directo, con datos de ejemplo parecidos a los de su operación. En sus instalaciones o por videollamada.",
       offer: "Hasta el 31/12/2026, el primer mes es gratis.",
-      wa: "Hablar por WhatsApp",
+      mailCta: "Enviar email",
       form: {
         name: "Nombre",
         namePh: "María García",
@@ -161,7 +161,7 @@ const es = {
         required: "Indique su nombre y email.",
         sentTitle: "Solicitud enviada",
         sentText: "Le contactaremos el mismo día o el siguiente día laborable.",
-        error: "No se pudo enviar. Pruebe por WhatsApp: +351 934 340 600.",
+        error: "No se pudo enviar. Escríbanos a leonardo.almonfrey@metamorcode.com.",
       },
     },
   },
@@ -221,9 +221,7 @@ const es = {
     title: "Ayuda de quien creó el sistema",
     text: "En días laborables, respondemos el mismo día o el siguiente día laborable. Fuera de horario, MetaSenior IA responde dentro del sistema.",
     channels: {
-      whatsapp: { title: "WhatsApp", text: "La forma más rápida para dudas del día a día." },
-      phone: { title: "Teléfono", text: "Para urgencias en la operación o en el cierre del mes." },
-      email: { title: "Email", text: "Para solicitudes con adjuntos o nuevas funcionalidades." },
+      email: { title: "Email", text: "Respondemos lo antes posible. Para dudas, solicitudes con adjuntos o nuevas funcionalidades." },
     },
     ai: {
       title: "MetaSenior IA",
@@ -237,7 +235,7 @@ const es = {
     faq: {
       title: "Preguntas frecuentes",
       text: "¿No encuentra la respuesta? Hable con nosotros.",
-      cta: "Hablar por WhatsApp",
+      cta: "Enviar email",
       items: [
         { q: "¿Cuánto se tarda en poner MetaSenior en marcha?", a: "Configuramos las reglas de negocio, importamos trabajadores, clientes y turnos desde Excel o papel y formamos al equipo. Todo esto está incluido en el alta única." },
         { q: "¿Qué cuenta como trabajador activo?", a: "Un trabajador o prestador de servicios con al menos un turno en el mes. Quien no trabajó ese mes no cuenta para la cuota mensual." },
