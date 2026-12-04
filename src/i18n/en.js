@@ -44,15 +44,20 @@ const en = {
 
   home: {
     hero: {
+      label1: "Human technology",
+      label2: "for senior care",
+      people1: "Real teams,",
+      people2: "real impact",
+      finTitle: "Automatic payroll and billing",
+      finText: "Freelancer invoices, deductions, advances and client invoices, calculated from clock-ins.",
       titleA: "Rotas, time clock and payroll for your care team,",
       titleEm: "in one system.",
       lead: "MetaSenior runs the day-to-day of home care companies and care homes, from the morning shift to the end-of-month payslip.",
       stat1Label: "Staff managed",
       stat2Label: "Days to close payroll",
       stat2Value: "8 → 2",
-      metricLabel: "time spent closing payroll",
-      impactTitle: "Human impact",
-      impactText: "Less paperwork, more time for those who need it.",
+      impactTitle: "Faster processes",
+      impactText: "From clock-in to payslip, with no Excel or paper.",
       illustrationAlt: "Illustration of an older woman smiling, eyes closed, face lifted",
       secondary: "See the system",
       screenAlt: "MetaSenior shift management screen with the list of the day's shifts",

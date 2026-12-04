@@ -55,15 +55,20 @@ const pt = {
 
   home: {
     hero: {
+      label1: "Tecnologia humana",
+      label2: "para o cuidado sénior",
+      people1: "Equipas reais,",
+      people2: "impacto real",
+      finTitle: "Salários e faturação automáticos",
+      finText: "Recibos verdes, descontos, adiantamentos e faturas aos clientes, calculados a partir das picagens.",
       titleA: "Escalas, ponto e salários da sua equipa de cuidado,",
       titleEm: "num só sistema.",
       lead: "O MetaSenior organiza o dia a dia de empresas de apoio domiciliário, lares e ERPI, do turno da manhã ao recibo do fim do mês.",
       stat1Label: "Colaboradores geridos",
       stat2Label: "Dias para fechar a folha",
       stat2Value: "8 → 2",
-      metricLabel: "tempo no fecho da folha",
-      impactTitle: "Impacto humano",
-      impactText: "Menos papel, mais tempo com quem precisa.",
+      impactTitle: "Processos ágeis",
+      impactText: "Do registo de ponto ao recibo, sem Excel nem papel.",
       illustrationAlt: "Ilustração de uma senhora idosa a sorrir, de olhos fechados e rosto erguido",
       secondary: "Ver o sistema",
       screenAlt: "Ecrã de gestão de turnos do MetaSenior com a lista de turnos do dia",

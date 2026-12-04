@@ -44,15 +44,20 @@ const fr = {
 
   home: {
     hero: {
+      label1: "Une technologie humaine",
+      label2: "pour l'accompagnement des seniors",
+      people1: "De vraies équipes,",
+      people2: "un vrai impact",
+      finTitle: "Paie et facturation automatiques",
+      finText: "Indépendants, retenues, avances et factures clients, calculés à partir des pointages.",
       titleA: "Plannings, pointage et paie de votre équipe de soins,",
       titleEm: "dans un seul système.",
       lead: "MetaSenior organise le quotidien des services d'aide à domicile et des EHPAD, de l'équipe du matin à la fiche de paie de fin de mois.",
       stat1Label: "Intervenants gérés",
       stat2Label: "Jours pour clôturer la paie",
       stat2Value: "8 → 2",
-      metricLabel: "de temps pour clôturer la paie",
-      impactTitle: "Impact humain",
-      impactText: "Moins de papier, plus de temps pour ceux qui en ont besoin.",
+      impactTitle: "Des processus agiles",
+      impactText: "Du pointage à la fiche de paie, sans Excel ni papier.",
       illustrationAlt: "Illustration d'une femme âgée souriante, les yeux fermés, le visage levé",
       secondary: "Voir le système",
       screenAlt: "Écran de gestion des postes de MetaSenior avec la liste des postes du jour",

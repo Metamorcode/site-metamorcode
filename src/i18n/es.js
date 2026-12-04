@@ -44,15 +44,20 @@ const es = {
 
   home: {
     hero: {
+      label1: "Tecnología humana",
+      label2: "para el cuidado de mayores",
+      people1: "Equipos reales,",
+      people2: "impacto real",
+      finTitle: "Nóminas y facturación automáticas",
+      finText: "Autónomos, descuentos, anticipos y facturas a clientes, calculados a partir de los fichajes.",
       titleA: "Turnos, fichaje y nóminas de su equipo de cuidado,",
       titleEm: "en un solo sistema.",
       lead: "MetaSenior organiza el día a día de empresas de ayuda a domicilio y residencias de mayores, del turno de la mañana a la nómina de fin de mes.",
       stat1Label: "Trabajadores gestionados",
       stat2Label: "Días para cerrar las nóminas",
       stat2Value: "8 → 2",
-      metricLabel: "de tiempo en el cierre de nóminas",
-      impactTitle: "Impacto humano",
-      impactText: "Menos papel, más tiempo con quien lo necesita.",
+      impactTitle: "Procesos ágiles",
+      impactText: "Del fichaje a la nómina, sin Excel ni papel.",
       illustrationAlt: "Ilustración de una mujer mayor sonriendo, con los ojos cerrados y el rostro alzado",
       secondary: "Ver el sistema",
       screenAlt: "Pantalla de gestión de turnos de MetaSenior con la lista de turnos del día",
