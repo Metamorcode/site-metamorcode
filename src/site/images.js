@@ -21,6 +21,12 @@ import butterflyWatermark from "@/assets/site/brand/borboleta-marca-agua.png";
 import fotoDomicilio from "@/assets/fotos/apoio-domiciliario.jpg";
 import fotoLar from "@/assets/fotos/lar-cadeiras-rodas.jpg";
 import fotoPorto from "@/assets/fotos/porto-ribeira.jpg";
+import fotoEdu from "@/assets/fotos/edu-marques.webp";
+import logoCuidarDeSi from "@/assets/fotos/cuidar-de-si-logo.webp";
+import metaboxProduct from "@/assets/fotos/metabox.webp";
+import metaboxLarComercio from "@/assets/fotos/metabox-lar-comercio.webp";
+import metaboxPadreAvelino from "@/assets/fotos/metabox-padre-avelino.webp";
+import metaboxBep from "@/assets/fotos/metabox-bep.webp";
 
 export const heroScreen = gestaoTurnos;
 
@@ -42,4 +48,7 @@ export const tourSlides = [
 ];
 
 export const brand = { wordmark, wordmarkWhite, butterflyWatermark };
-export const photos = { domicilio: fotoDomicilio, lar: fotoLar, porto: fotoPorto };
+// MetaBox: imagem comercial e fotos reais (logótipo do cliente substituído por "Logo do cliente").
+export const metabox = { product: metaboxProduct, photos: [metaboxLarComercio, metaboxPadreAvelino, metaboxBep] };
+
+export const photos = { domicilio: fotoDomicilio, lar: fotoLar, porto: fotoPorto, edu: fotoEdu, cuidarDeSi: logoCuidarDeSi };

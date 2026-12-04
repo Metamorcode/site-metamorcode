@@ -40,7 +40,7 @@ export default function HomeHero() {
           <dl className="mc-nhero__stats">
             <div className="mc-nstat">
               <dt>{h.stat1Label}</dt>
-              <dd>300+</dd>
+              <dd>{h.stat1Value}</dd>
             </div>
             <div className="mc-nstat mc-nstat--fill">
               <dt>{h.stat2Label}</dt>

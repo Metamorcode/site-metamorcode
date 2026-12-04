@@ -4,6 +4,9 @@ import HomeHero from "./HomeHero";
 import ProductTour from "./ProductTour";
 import Ecosystem from "./Ecosystem";
 import DemoForm from "./DemoForm";
+import { photos } from "./images";
+import Icon from "./Icon";
+import MetaBoxOffer from "./MetaBoxOffer";
 
 export default function HomePage() {
   usePageMeta("home");
@@ -17,10 +20,32 @@ export default function HomePage() {
       <Ecosystem />
 
       <section id="resultados" className="mc-quote">
-        <figure className="mc-container">
-          <blockquote>{h.quote.text}</blockquote>
-          <figcaption>{h.quote.author}</figcaption>
-        </figure>
+        <div className="mc-container mc-quote__grid">
+          <div className="mc-quote__media">
+            <span className="mc-quote__band" aria-hidden="true" />
+            <span className="mc-quote__arc" aria-hidden="true" />
+            <img src={photos.edu} alt={h.quote.author} width="540" height="575" loading="lazy" />
+            <span className="mc-quote__logo">
+              <img src={photos.cuidarDeSi} alt="Cuidar de Si, apoio domiciliário" width="320" height="286" loading="lazy" />
+            </span>
+          </div>
+          <figure className="mc-quote__body">
+            <span className="mc-quote__mark" aria-hidden="true">“</span>
+            <blockquote>
+              <p className="mc-quote__lead">{h.quote.lead}</p>
+              <p className="mc-quote__text">{h.quote.text}</p>
+            </blockquote>
+            <figcaption className="mc-quote__author">
+              <span className="mc-quote__line" aria-hidden="true" />
+              <span>{h.quote.author}</span>
+            </figcaption>
+            <ul className="mc-quote__points">
+              {h.quote.points.map((p) => (
+                <li key={p}><Icon name="check" size={16} stroke={2.4} />{p}</li>
+              ))}
+            </ul>
+          </figure>
+        </div>
       </section>
 
       <section id="precos" className="mc-section mc-container">
@@ -40,7 +65,8 @@ export default function HomePage() {
             </div>
           ))}
         </div>
-        <p className="mc-note">{h.pricing.note1}<br />{h.pricing.note2}</p>
+        <p className="mc-note">{h.pricing.note1} {h.pricing.note2}</p>
+        <MetaBoxOffer />
       </section>
 
       <DemoForm />

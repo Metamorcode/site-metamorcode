@@ -1,12 +1,14 @@
-import { useLang } from "@/i18n";
+import { Link } from "react-router-dom";
+import { useLang, useLocalPath } from "@/i18n";
 import { usePageMeta } from "./SiteLayout";
 import { brand } from "./images";
-import { APP_URL, EMAIL, mailtoUrl } from "./contacts";
+import { EMAIL, mailtoUrl } from "./contacts";
 import Icon from "./Icon";
 
 export default function SupportPage() {
   usePageMeta("support");
   const { t } = useLang();
+  const path = useLocalPath();
   const s = t.support;
   const channels = [
     { key: "email", icon: "mail", href: mailtoUrl(t.common.mailHelp), value: EMAIL },
@@ -43,7 +45,7 @@ export default function SupportPage() {
         <div className="mc-duo__client">
           <h2>{s.client.title}</h2>
           <p>{s.client.text}</p>
-          <a className="mc-btn" href={APP_URL}>{t.common.topbar.login}</a>
+          <Link className="mc-btn" to={path("/") + "#contacto"}>{t.home.contact.title}</Link>
         </div>
       </section>
 
